@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "IPOT QR Ordering",
+    "slug": "ipot-qr-ordering",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A84FF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ipot.qrordering",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is needed to scan QR codes at your table."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A84FF"
+      },
+      "package": "com.ipot.qrordering",
+      "permissions": ["CAMERA"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow IPOT to access your camera to scan QR codes."
+        }
+      ]
+    ],
+    "scheme": "ipot",
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
